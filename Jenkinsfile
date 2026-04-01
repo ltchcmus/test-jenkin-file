@@ -1,5 +1,7 @@
 pipeline {
-    agent any
+    agent {
+        label "for-testing"
+    }
 
     environment {
         PYTHON_VERSION = "3.10"
